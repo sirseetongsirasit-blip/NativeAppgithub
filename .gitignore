@@ -1,0 +1,17 @@
+# Environment files
+.env
+.env.*
+!.env.example
+frontend/.env
+
+# Dependencies
+node_modules/
+
+# Build & Expo outputs
+backend/dist/
+frontend/.expo/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
